@@ -1,0 +1,38 @@
+SPARC Data Collection Verification -- Summary
+Run date: 2026-07-16
+
+Input file md5 checksums (all verified against Zenodo record 16284118):
+  SPARC_Lelli2016c.mrt: 6181df386bfc05868a3700c196e800da
+  MassModels_Lelli2016c.mrt: fe6188538c3f5504f70f486ff6b4d29c
+  Rotmod_LTG.zip: e4c8b92766026770ed35e5889064e12b
+
+N galaxies passing all cuts: 66
+
+Per-cut failure breakdown (galaxies removed by each individual cut, applied alone):
+  T <= 7 (drops Sdm/Sm/Im/BCD, T in 8-11): removes 81
+  Q == 1 (High quality only):              removes 76
+  Inc > 30 deg:                            removes 17
+  Npoints >= 5 (rotation-curve points):    removes 4
+
+S0 galaxies (T==0) admitted by the default T<=7 cut among survivors: 2
+  (tighten to 1 <= T <= 7 for strictly-spirals-only)
+
+Among survivors:
+  with a bulge (nonzero Vbul somewhere): 22 / 66
+  distance range: 3.16 - 127.80 Mpc
+  Hubble type (T) range: 0 - 7
+
+Master galaxies with no matching MassModels entry: 0
+
+Data-quality note: astropy.io.ascii.read(path, format='mrt') failed on
+SPARC_Lelli2016c.mrt (fixed-width byte offsets in the file do not match
+its own header spec); a whitespace-tokenization fallback using the same
+astropy-derived column names/dtypes was used instead and verified against
+all 175 rows. MassModels_Lelli2016c.mrt read natively without issue.
+
+Cross-check (MassModels vs rotmod files): NGC5055 (pure-disk), NGC7814
+(bulge-dominated), NGC2841 (central HI depression) all agreed at the
+rounding level (max|diff| <= 1e-2 km/s) on Rad, Vobs, Vgas, Vdisk, Vbul.
+
+Out of scope, not performed: no Y applied to Vdisk/Vbul, no Vbar built,
+no forward model / fitting / MCMC / SMBH-Xi decision.
