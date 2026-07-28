@@ -1,0 +1,2 @@
+stage5_out_long/chain_NGC2403_corrected_piecewise.npz filter=lfs diff=lfs merge=lfs -text
+stage5_out_long/chain_NGC2403_baseline_piecewise.npz filter=lfs diff=lfs merge=lfs -text

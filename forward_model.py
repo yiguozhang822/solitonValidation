@@ -199,6 +199,15 @@ SOLITON_TRUNC_RC = None
 HALO_MODE = 'piecewise'      # 'piecewise' | 'additive' (Stage 9 variant)
 ALPHA_FIDUCIAL = 3.0         # r_a = alpha * r_c, Khelashvili Table 2
 
+# ---- DECISION S1: keep derive_halo_scalars out of the likelihood loop ----
+# derive_halo_scalars() is a 120-iteration bisection, each step evaluating
+# dm_enclosed_mass, for a quantity the likelihood never reads.  Inside an MCMC
+# it dominates the runtime.  Stage 5 sets this False at runtime and recomputes
+# (r200, M200, c200, V200) from the posterior afterwards, which is identical
+# and costs 800 evaluations instead of 5e5.  Default True preserves the
+# existing --selftest and --demo behaviour byte for byte.
+DERIVE_SCALARS_IN_FORWARD = True
+
 
 # =====================================================================
 # SECTION 1.  THE UNIT BRIDGE  (Gap A)
@@ -898,7 +907,15 @@ def forward_model(gal, theta, cmap, apply_correction=True, R=None):
         f_r, f_rho, in_box = cmap(Xi, fb_core, eta if np.isfinite(eta) else np.nan)
     else:
         f_r, f_rho = 1.0, 1.0
-        in_box = (BOX_FB[0] <= fb_core <= BOX_FB[1]) and np.isfinite(eta)
+        # DECISION S2: the corrected arm rejects eta outside the library box
+        # through cmap().  The uncorrected arm must use the IDENTICAL
+        # admissible region.  Otherwise the two Paper 2 arms explore different
+        # parameter volumes and Stage 8 cannot separate "the correction changed
+        # the fit" from "the correction changed what was allowed", which is the
+        # whole measurement.
+        in_box = (BOX_FB[0] <= fb_core <= BOX_FB[1]
+                  and np.isfinite(eta)
+                  and BOX_ETA[0] <= eta <= BOX_ETA[1])
     in_box = bool(in_box and eta_measured)
 
     # --- 4. corrected core -------------------------------------------
@@ -952,7 +969,8 @@ def forward_model(gal, theta, cmap, apply_correction=True, R=None):
             'rc0_below_Rmin': bool(rc0 < gal.Rmin),
             'r_a_kpc': alpha * r_c,
             'halo_scalars': (derive_halo_scalars(r_c, rho_c, alpha, r_n)
-                             if HALO_MODE == 'piecewise' else None),
+                             if HALO_MODE == 'piecewise'
+                             and DERIVE_SCALARS_IN_FORWARD else None),
             'eta_extrapolated': eta_extrap,
             'eta_fully_extrapolated': eta_full_extrap,
             'eta_outer_extrapolated': eta_outer_extrap,

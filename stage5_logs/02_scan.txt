@@ -1,0 +1,60 @@
+INNER_EXTRAP = powerlaw, N_INNER_FIT = 4, PLUMMER_MATCH_FACTOR = 2.0, REQUIRE_MEASURED_ETA = True
+scanning the 66 SELECTED galaxies
+
+VALID out of 66: in box AND eta measured (r_c0 >= R_min).
+  r_c0 kpc    0.3    0.5    0.7      1    1.5      2      3      5
+  m22
+    0.05       14     28     35     46     50     55     44     30
+     0.1       14     28     35     42     41     37     30     19
+     0.2       14     28     30     31     28     25     18      4
+     0.5       12     21     21     20     13      9      1      0
+       1       11     15     15     10      1      1      0      0
+       2        8      9      6      1      0      0      0      0
+  With REQUIRE_MEASURED_ETA this is the count Stage 5 actually uses,
+  and it is identical under powerlaw and solid_body by construction.
+
+RAW out of 66: in box, eta either measured or extrapolated.
+  r_c0 kpc    0.3    0.5    0.7      1    1.5      2      3      5
+  m22
+    0.05       66     66     66     66     65     64     48     31
+     0.1       66     65     64     58     51     41     32     19
+     0.2       63     57     52     42     35     27     18      4
+     0.5       52     43     35     26     15      9      1      0
+       1       44     31     23     12      1      1      0      0
+       2       32     18      7      1      0      0      0      0
+  raw - valid is the extrapolation-only inflation the old scan reported.
+
+OF THE VALID: how many have 2*r_c0 > R_max, i.e. the outer
+  r_c0 kpc    0.3    0.5    0.7      1    1.5      2      3      5
+  m22
+    0.05        0      0      0      0      0      0      3     11
+     0.1        0      0      0      0      0      0      3      9
+     0.2        0      0      0      0      0      0      3      4
+     0.5        0      0      0      0      0      0      0      0
+       1        0      0      0      0      0      0      0      0
+       2        0      0      0      0      0      0      0      0
+  Plummer match is extrapolated.  NOT rejected.  This bias runs
+  OPPOSITE to the disk-mass bias: it pushes eta too LOW (too much
+  compression), while R V^2/G on the disk pushes eta too HIGH.
+
+BLOCKED BY f_b out of 66: eta measured & in box, f_b > 0.8.
+  r_c0 kpc    0.3    0.5    0.7      1    1.5      2      3      5
+  m22
+    0.05        0      0      0      0      0      1     15     32
+     0.1        0      0      0      4      9     19     29     43
+     0.2        0      0      5     15     22     31     41     58
+     0.5        2      7     14     26     37     47     58     62
+       1        3     13     20     36     49     55     59     62
+       2        6     19     29     45     50     56     59     62
+  This is the Stage 6 payoff: galaxies that would become usable if the
+  map were extended above f_b = 0.8 with new BVP solves.
+
+BEST CELL (by valid count): m22 = 0.05, r_c0 = 2 kpc, log10 M_sol,0 = 10.652
+  55/66 valid, 64/66 raw, 1 more blocked only by f_b
+
+PER-GALAXY UNION: 58/66 galaxies are valid for
+  at least one r_c0 at some m22 on this grid.  Because M_sol,0 is
+  per-galaxy in Stage 7, THIS union, not any single cell, is the real
+  ceiling on how many galaxies Stage 7 can use.
+
+wrote stage5_logs/forward_model_scan_powerlaw.csv   (3168 rows)

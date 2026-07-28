@@ -1,0 +1,180 @@
+==========================================================================
+  DERIVED CONSTANTS
+==========================================================================
+  G                    = 4.300917271e-06 kpc (km/s)^2 / Msun
+  hbar^2/(G m^2)       = 8.545789e+07 Msun kpc   (m22 = 1)
+  X_C0                 = 1.299271
+  rho_c normalization  = 1.937944e+07 Msun/kpc^3   (mode = bvp)
+  Schive mass coeff    = 11.586483   (M_tot = C rho_c r_c^3)
+  M_sol0 * r_c0        = 2.245396e+08 Msun kpc      (m22 = 1)
+  rho_crit             = 147.8993 Msun/kpc^3  (H0 = 73.0)
+  ratio window for eta in [0.1, 5] = [0.14725, 0.98888]
+
+==========================================================================
+  A.  UNIT BRIDGE vs LITERATURE
+==========================================================================
+  [PASS] rho_c norm within 3% of Schive 1.9e7   1.9379e+07 vs 1.90e7, offset +2.00%
+  [PASS] recorded x_c0 matches the hard-coded X_C0   1.299271438 vs 1.299271000  (calibrated 2026-07-27)
+  [PASS] analytic M*r_c matches the BVP-measured bridge within 5%   2.2454e+08 vs 2.2898e+08, seam -1.94%
+  [PASS] M(<r_c)/M_tot = 0.25 as quoted for the Schive core radius   0.24078
+  ... Schive-shape implies BVP mass integral mu0 = 2.022279.
+      Run --calibrate to measure the true mu0; the difference is the
+      Gap E seam and belongs in the paper as a stated limitation.
+
+==========================================================================
+  B.  SOLITON PROFILE
+==========================================================================
+  [PASS] closed-form I(y) matches quadrature across all three branches   max rel err 2.28e-13
+  [PASS] I(inf) = 33 pi / 4096 exactly
+  [PASS] M_sol(<r) strictly increasing out to 20 r_c
+  [PASS] M_sol(<r) non-decreasing everywhere
+  [PASS] M_sol(inf) = C rho_c r_c^3
+  [PASS] round trip M_sol0 -> r_c0 -> total mass of the profile   r_c0 = 0.7485 kpc
+  [PASS] V_sol peaks near 1.9 r_c   peak at 1.959 r_c
+  [PASS] V_sol declines outside the peak
+  ... m22=0.1   log10 M_sol0=7.0   -> r_c0 =  2245.3959 kpc
+  ... m22=0.1   log10 M_sol0=8.5   -> r_c0 =    71.0057 kpc
+  ... m22=0.1   log10 M_sol0=10.0  -> r_c0 =     2.2454 kpc
+  ... m22=1.0   log10 M_sol0=7.0   -> r_c0 =    22.4540 kpc
+  ... m22=1.0   log10 M_sol0=8.5   -> r_c0 =     0.7101 kpc
+  ... m22=1.0   log10 M_sol0=10.0  -> r_c0 =     0.0225 kpc
+  ... m22=10.0  log10 M_sol0=7.0   -> r_c0 =     0.2245 kpc
+  ... m22=10.0  log10 M_sol0=8.5   -> r_c0 =     0.0071 kpc
+  ... m22=10.0  log10 M_sol0=10.0  -> r_c0 =     0.0002 kpc
+  [PASS] r_c0 in 0.1 to 5 kpc for m22 = 1, log10 M_sol0 in [7.7, 9.3]   0.113 to 4.480 kpc
+
+==========================================================================
+  C.  CORRECTION MAP
+==========================================================================
+  [PASS] reproduces all 630 library nodes   630 rows, all in box
+  [PASS] f_r   max error below 1%   max 0.640%  p95 0.256%
+  [PASS] f_rho max error below 3%   max 1.817%  p95 0.728%
+  ... Xi = 0 slice (63 nodes): f_r max 0.566%, f_rho max 1.195%   <- the regime Paper 2 uses
+  [PASS] f_b -> 0 at Xi = 0 gives f_r -> 1 and f_rho -> 1 within the fit error   worst over the 7 (Xi, f_b) = (0, 0) nodes: f_r 0.566%, f_rho 1.195%
+      NOTE: the map does not return exactly 1 at (Xi, f_b) = (0, 0), where
+      the answer is known exactly.  In fact these trivial nodes carry the
+      LARGEST errors in the whole Xi = 0 slice, because nothing in the
+      unconstrained least squares pins ln f = 0 there.  No SPARC galaxy has
+      f_b exactly 0, so this does not bias the fits, but it is a real and
+      cheap-to-fix property: constraining sum_ij c_ijk (-1)^(i+j) = 0 for
+      each k would force the limit exactly.  Left alone here because it
+      would modify the published Paper 1 map; flag it in the write-up.
+  [PASS] out-of-box f_b flagged
+  [PASS] out-of-box eta flagged
+  [PASS] nan input flagged
+  ... mass closure f_rho f_r^3 on the Xi = 0 slice, by eta:
+        eta = 0.1  closure in [0.4120, 1.0000]   worst  58.8%
+        eta = 0.3  closure in [0.6602, 1.0000]   worst  34.0%
+        eta = 0.5  closure in [0.7968, 1.0000]   worst  20.3%
+        eta = 1.0  closure in [0.9552, 1.0000]   worst   4.5%
+        eta = 1.5  closure in [0.9991, 1.0436]   worst   4.4%
+        eta = 2.0  closure in [1.0000, 1.0870]   worst   8.7%
+        eta = 5.0  closure in [1.0000, 1.1548]   worst  15.5%
+  [PASS] mass closure within 5% for eta in [1, 1.5]   worst 4.5%
+
+==========================================================================
+  D.  PLUMMER DESCRIPTOR INVERSION
+==========================================================================
+  [PASS] eta -> ratio -> eta round trip over the whole box   max rel err 1.40e-14
+  [PASS] ratio strictly decreasing in eta
+  [PASS] ratio matches the closed form at the box edges   eta=0.1 -> 0.988882, eta=5 -> 0.147247
+  [PASS] eta -> 0 limit is 1
+  [PASS] eta -> inf limit is 1/k^3
+  [PASS] ratio below 1/8 rejected
+  [PASS] ratio above 1 rejected
+
+==========================================================================
+  D2.  INNER EXTRAPOLATION (DECISION D2)
+==========================================================================
+  [PASS] inner slope recovered from a known power law   fitted 1.500000, true 1.5
+  [PASS] powerlaw ratio matches the analytic 2^-(1+p)   0.176777 vs 0.176777
+  [PASS] powerlaw yields a finite eta where solid_body cannot   eta = 3.2468
+  [PASS] solid_body pins the ratio at exactly 1/8 and rejects eta   ratio 0.125000, eta nan
+      That is the NGC2841 failure reproduced in three lines: under
+      solid_body an all-extrapolated pair is degenerate by construction.
+      DECISION D3: REQUIRE_MEASURED_ETA = True.  With it
+      True, both of the above are rejected as invalid regardless of rule,
+      so INNER_EXTRAP cannot affect any Stage 5 count.  Verifying:
+      active setting restored to INNER_EXTRAP = powerlaw
+  [PASS] outer-extrapolation flag fires iff 2*r_c0 > R_max   far=True, near=False
+  [PASS] a sub-R_min core is invalid under all three inner rules   {'powerlaw': False, 'solid_body': False, 'flat': False}
+
+==========================================================================
+  D3.  DISK MASS FROM SURFACE BRIGHTNESS (DECISION D4)
+==========================================================================
+  [PASS] M_disk matches 2 pi Sigma0 Rd^2 [1-(1+x)exp(-x)]   max rel err 8.12e-07   (2 pi, not pi)
+  [PASS] Rd recovered from the SB profile   fitted 2.500000 vs 2.5
+
+==========================================================================
+  E.  NFW
+==========================================================================
+  [PASS] M_NFW(<r) strictly increasing
+  [PASS] M_NFW(r200) = M200   r200 = 200.59 kpc
+  [PASS] V_NFW -> 0 at the centre
+  [PASS] V200 = 10 H0 r200
+
+==========================================================================
+  E2.  PIECEWISE SOLITON + NFW (DECISION C1 REVISED)
+==========================================================================
+  [PASS] no spurious mass jump at r_a (increment = 4 pi r^2 rho dr)   observed 1449.381 vs predicted 1449.379 Msun
+  [PASS] rho continuous at r_a to machine precision   4.17165526e+06 vs 4.17165526e+06
+  [PASS] M_DM strictly increasing across r_a
+  [PASS] alpha huge reduces to the pure soliton
+  [PASS] derived V200 = 10 H0 r200   r200=60.63 kpc  M200=2.762e+10  c200=5.05  V200=44.3
+  [PASS] derived M200 matches the 200 rho_crit definition
+
+==========================================================================
+  F.  SPARC DATA AND ASSEMBLED MODEL
+==========================================================================
+  ... using Stage 2 selection from selected_galaxies.csv: 66 galaxies
+  [PASS] parsed 175 galaxies / 3391 rows from MassModels_Lelli2016c.mrt   175 galaxies, 3391 rows
+  [PASS] NGC7814 innermost V_gas is negative and enters signed   g_gas[0] = -0.4761 (km/s)^2
+  ... 2/175 galaxies have V_bar >= V_obs at R_max with Yd=0.5, Yb=0.7:
+        UGC06628     ratio 1.078
+        UGC04305     ratio 1.007
+      Expected for low-quality objects at fixed Upsilon; check they
+      are outside your selection rather than assuming a code bug.
+  [PASS] V_bar < V_obs at R_max across the 66 SELECTED galaxies   worst is NGC5005 at 0.760
+  [PASS] NGC0024 V_model peak in [50, 150] km/s   59.7 km/s
+      r_c0=0.564 kpc  f_b=0.3823  eta=1.533  f_r=0.8497  f_rho=1.6592  closure=1.018  in_box=True
+  [PASS] NGC7814 V_model peak in [100, 350] km/s   292.5 km/s
+      r_c0=0.564 kpc  f_b=29.5049  eta=0.832  f_r=0.7271  f_rho=2.3950  closure=0.921  in_box=False
+  [PASS] NGC2841 V_model peak in [150, 400] km/s   232.8 km/s
+      r_c0=0.564 kpc  f_b=77.3116  eta=0.205  f_r=0.5538  f_rho=3.3311  closure=0.566  in_box=False
+  ... box occupancy at m22=1, log10 M_sol0=8.6 (r_c0 = 0.564 kpc), over 66 galaxies:
+        28 in box; 0 fail eta, 38 fail f_b
+        37 have r_c0 < R_min, and 20 have 2*r_c0 < R_min
+      Those last two matter: with 2*r_c0 inside R_min the inner
+      extrapolation forces M ~ R^3, the mass ratio is exactly 1/8, and
+      eta is auto-rejected at the eta -> inf edge no matter what the
+      baryons do.  If n_2rc is close to the eta failure count, the
+      rejections are DECISION D2 talking, not the galaxies.
+      This is the Gap C diagnostic.  If it fires constantly across the
+      real prior volume, the box needs extending with new BVP solves,
+      which is a finding rather than a nuisance.
+
+  DISK MASS CHANGE at r_c0 = 0.564 kpc (m22=1, log10 M_sol0=8.6):
+    galaxy           Rd  rc0/Rd  Mnew/Mold   gas%  gas_resid%
+    ESO079-G014    5.09   0.111      2.874    0.5         1.2
+    ESO116-G012    1.47   0.383      2.497   -0.2        -0.1
+    ESO563-G021    5.24   0.108      2.952    0.0         0.0
+    F568-3         4.66   0.121      3.287    0.5         1.1
+    F568-V1        2.71   0.208      2.762   -0.6        -0.8
+    F571-8         1.58   0.357      1.973    0.1         0.1
+    F574-1         3.84   0.147      3.397    0.0         0.1
+    F583-4         1.95   0.290      2.741    0.8         0.6
+    IC4202         5.55   0.102      1.102    0.0         0.1
+    NGC0024        1.28   0.441      1.880    1.4         0.6
+    NGC0100        1.72   0.327      2.485   -0.5        -0.4
+    NGC0801        6.78   0.083      1.230    0.0         0.0
+    Expect Mnew/Mold roughly 1.1x to 2.5x here, NOT 2x to 4x.
+    Near 1.0 across the board means the SB columns are not parsing.
+    gas_resid% is INDICATIVE, not a bound: it applies the STELLAR
+    scale length to the gas.  HI is more extended, so x_gas < x_star,
+    g is smaller, and the TRUE gas residual is LARGER than shown.
+    A real bound needs Sigma_gas, which SPARC tabulates in neither
+    MassModels nor Rotmod.  MHI and RHI from the main table would do
+    it; that is Change 3 work.
+
+  52 / 52 passed, 0 failed
+
