@@ -243,6 +243,13 @@ def main(argv=None):
     ap.add_argument('--outdir', default='stage5_out')
     ap.add_argument('--force', action='store_true',
                     help='overwrite an existing run with the same tag')
+    ap.add_argument('--moves', choices=['stretch', 'de'], default='stretch',
+                    help="'stretch' is procedure 8 as locked: StretchMove(a=2), "
+                         "following Li et al. 2020. 'de' is DEMove 0.8 + "
+                         "DESnookerMove 0.2, which adapts to curved "
+                         "degeneracies that affine invariance does not help "
+                         "with. This changes sampler EFFICIENCY only; the "
+                         "posterior is identical either way.")
     ap.add_argument('--fb-ceiling', type=float, default=None,
                     help='DIAGNOSTIC: override BOX_FB[1] in the in_box test. '
                          'Permitted with --mode baseline only, because the '
@@ -275,6 +282,8 @@ def main(argv=None):
         tag += '_flatmsol'
     if args.fb_ceiling is not None:
         tag += f'_fbceil{args.fb_ceiling:g}'
+    if args.moves != 'stretch':
+        tag += f'_{args.moves}'
 
     # A run that differs only in the floor or the prior normalisation used to
     # collide with the unfloored run and overwrite it silently.
@@ -385,9 +394,16 @@ def main(argv=None):
               f'{nwalkers * (args.burn + args.steps) * (time.time() - t0) / 300 / 60:.1f} min')
 
     # ---- sample -----------------------------------------------------
+    if args.moves == 'stretch':
+        _moves = [(emcee.moves.StretchMove(a=2.0), 1.0)]
+    else:
+        _moves = [(emcee.moves.DEMove(), 0.8),
+                  (emcee.moves.DESnookerMove(), 0.2)]
+    print(f'  move set: {args.moves}')
+
     sampler = emcee.EnsembleSampler(
         nwalkers, ctx.ndim, logpost,
-        moves=[(emcee.moves.StretchMove(a=2.0), 1.0)],
+        moves=_moves,
         blobs_dtype=L.BLOBS_DTYPE)
 
     # emcee seeds its proposal stream from OS entropy and exposes no seed
@@ -552,6 +568,7 @@ def main(argv=None):
             fixed=ctx.fixed, fit_bulge=ctx.fit_bulge,
             D0=ctx.D0, eD0=ctx.eD0, inc0=ctx.inc0, einc0=ctx.einc0,
             walkers=nwalkers, burn=args.burn, steps=args.steps,
+            moves=args.moves,
             floor_kms=args.floor_kms, floor_frac=args.floor_frac,
             acceptance=acc, acceptance_ok=bool(acc_ok),
             tau=[float(t) for t in tau], tau_max=float(tau_max),
