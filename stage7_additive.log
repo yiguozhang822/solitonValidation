@@ -1,0 +1,480 @@
+Stage 7 production: 66 galaxies x 2 arms = 132 runs, 66 jobs
+  multi-basin init: up to 5 basins, separated by >= 0.25 dex in r_c0, centers SHARED across arms
+  sampling basis: (log10_m22, log10[m22^2 Msol0]), unit Jacobian
+  200 walkers, 3000 burn, 20000 production, thin 20, moves=de
+  8 process(es), outdir stage7_additive
+
+The chain is shorter than 50 times the integrated autocorrelation time for 1 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 400;
+tau: [316.41647282 163.34745453 560.15715657 232.62823012 160.04543105
+ 150.95941967 317.68675641]
+The chain is shorter than 50 times the integrated autocorrelation time for 6 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 400;
+tau: [ 747.28389187  633.13157767 1165.08461336  551.28875985  448.57042079
+  603.72667431  386.33810122]
+The chain is shorter than 50 times the integrated autocorrelation time for 6 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 400;
+tau: [880.73552095 747.55859089 999.25152054 601.67510831 422.37647463
+ 646.21192891 330.94637482]
+The chain is shorter than 50 times the integrated autocorrelation time for 5 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 400;
+tau: [ 696.69759845  508.74506927 1055.53548254  675.35030908  314.060159
+  311.08429552  458.19043588]
+The chain is shorter than 50 times the integrated autocorrelation time for 7 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 400;
+tau: [1827.00389068 1833.35342601  767.97789331 1796.92688985  788.78081479
+ 1610.60749375  467.50715213]
+The chain is shorter than 50 times the integrated autocorrelation time for 2 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 400;
+tau: [360.98519358 276.48252491 509.15463307 611.70658932 172.56344813
+ 153.63876072 182.25818945]
+The chain is shorter than 50 times the integrated autocorrelation time for 2 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 400;
+tau: [355.87109078 309.09276383 505.80898286 524.72226398 226.92303649
+ 222.30449213 236.69818268]
+The chain is shorter than 50 times the integrated autocorrelation time for 1 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 400;
+tau: [281.84256973 156.42795615 539.5382396  238.66768546 158.36366936
+ 147.18432085 295.99540486]
+The chain is shorter than 50 times the integrated autocorrelation time for 6 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 400;
+tau: [625.17345831 637.12035714 945.58058932 542.39379761 396.29000267
+ 622.34514099 407.90455218]
+The chain is shorter than 50 times the integrated autocorrelation time for 3 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 400;
+tau: [453.48388427 416.29221063 406.28681707 384.60839807 277.73617634
+ 353.15199811 169.77970161]
+The chain is shorter than 50 times the integrated autocorrelation time for 5 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 400;
+tau: [801.48454164 675.6153504  938.61665309 557.9215201  366.4433936
+ 581.19153806 271.58185509]
+The chain is shorter than 50 times the integrated autocorrelation time for 5 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 400;
+tau: [ 741.03637787  522.1631702  1029.81726768  665.98952307  302.18839818
+  306.39609838  430.21784431]
+The chain is shorter than 50 times the integrated autocorrelation time for 6 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 400;
+tau: [1635.46506246 1638.46481577  615.81902932 1553.63305031  687.83834799
+ 1526.32761118  389.8197998 ]
+The chain is shorter than 50 times the integrated autocorrelation time for 3 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 400;
+tau: [405.80295107 312.3871609  571.86569776 681.47245491 189.71391161
+ 179.16798652 205.24124165]
+The chain is shorter than 50 times the integrated autocorrelation time for 2 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 400;
+tau: [342.29904638 299.93177164 494.26360178 530.17828301 224.66963482
+ 213.17707342 220.43438262]
+The chain is shorter than 50 times the integrated autocorrelation time for 8 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 400;
+tau: [2477.52887097 2477.20710446 1331.06860277 2390.30405768  640.85147251
+ 2177.69643226 2226.88368722  664.97257359]
+The chain is shorter than 50 times the integrated autocorrelation time for 2 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 400;
+tau: [355.16874873 293.55686687 449.51157263 441.37951313 182.19938587
+ 262.88901773 164.90098553]
+The chain is shorter than 50 times the integrated autocorrelation time for 2 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 400;
+tau: [233.18905214 239.44688255 574.97888231 599.13589893 204.10416891
+ 210.92998298 197.37547281 214.39785499]
+The chain is shorter than 50 times the integrated autocorrelation time for 7 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 400;
+tau: [871.67844564 852.58438571 792.31446078 920.80985381 434.85460624
+ 806.37179242 417.12425168]
+The chain is shorter than 50 times the integrated autocorrelation time for 8 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 400;
+tau: [2511.74855924 2510.36709983 1383.04447672 2419.96493995  674.95840904
+ 2170.799427   2228.77222312  677.76957728]
+The chain is shorter than 50 times the integrated autocorrelation time for 2 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 400;
+tau: [346.75157361 297.79998835 427.29112801 443.58232041 168.30496605
+ 247.91011092 157.99722524]
+The chain is shorter than 50 times the integrated autocorrelation time for 5 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 400;
+tau: [592.09690622 534.36017103 687.92257976 713.2626805  303.54759519
+ 503.0006008  206.72245809]
+The chain is shorter than 50 times the integrated autocorrelation time for 4 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 400;
+tau: [445.26513603 355.79543647 770.44160272 864.19790484 385.23610251
+ 320.08098724 429.06316715]
+The chain is shorter than 50 times the integrated autocorrelation time for 3 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 400;
+tau: [364.29759985 291.89848215 760.15483922 820.69904037 383.58271645
+ 274.1884889  448.29303504 252.0871751 ]
+/opt/homebrew/Caskroom/miniconda/base/envs/yiguo/lib/python3.11/site-packages/emcee/autocorr.py:38: RuntimeWarning: invalid value encountered in divide
+  acf /= acf[0]
+The chain is shorter than 50 times the integrated autocorrelation time for 5 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 400;
+tau: [          nan 1293.38179584 1322.76971718 1228.161278    609.34388182
+ 1362.96710472           nan]
+The chain is shorter than 50 times the integrated autocorrelation time for 5 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 400;
+tau: [857.56016601 841.33151304 720.44019839 854.86674529 377.10701261
+ 783.0310073  393.93143705]
+The chain is shorter than 50 times the integrated autocorrelation time for 5 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 400;
+tau: [559.93511094 516.42803746 612.3772384  645.94046008 281.99476287
+ 487.49250365 187.64965408]
+The chain is shorter than 50 times the integrated autocorrelation time for 5 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 400;
+tau: [552.77394069 479.04634317 744.20811293 829.75182916 393.68425139
+ 348.12023213 403.3072215 ]
+The chain is shorter than 50 times the integrated autocorrelation time for 7 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 400;
+tau: [1360.02273753 1380.7258375  1337.64927573 1282.20535071  660.67967198
+ 1389.55850204  687.94147674]
+The chain is shorter than 50 times the integrated autocorrelation time for 4 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 400;
+tau: [ 825.11848139  584.84944039 1109.92778435  542.26670792  397.46820631
+  287.11047014  269.91716704]
+The chain is shorter than 50 times the integrated autocorrelation time for 6 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 400;
+tau: [1003.57524931 1049.39886539 1174.45019339 1149.28326184  581.32323151
+  833.70323744  357.36509251]
+The chain is shorter than 50 times the integrated autocorrelation time for 2 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 400;
+tau: [396.08974336 221.10112998 664.56411675 717.16777665 173.50197522
+ 190.0607908  150.99454769]
+The chain is shorter than 50 times the integrated autocorrelation time for 4 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 400;
+tau: [ 867.35486323  633.18861987 1028.55255191  507.65102219  372.32457597
+  262.56838185  228.888103  ]
+The chain is shorter than 50 times the integrated autocorrelation time for 1 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 400;
+tau: [383.18876046 315.67780995 463.3438797  222.10754871 206.09848217
+ 204.28951834 139.45933772]
+The chain is shorter than 50 times the integrated autocorrelation time for 3 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 400;
+tau: [ 647.99282616  303.43357785 1249.29937729 1111.36282715  313.72176824
+  272.42501601  212.04987738]
+The chain is shorter than 50 times the integrated autocorrelation time for 2 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 400;
+tau: [303.24050533 193.89836607 499.91496054 608.58141997 147.83312689
+ 158.91595429 133.32543043]
+The chain is shorter than 50 times the integrated autocorrelation time for 6 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 400;
+tau: [ 907.91543969  965.19828948 1218.25947578 1180.08071248  658.5394382
+  839.62051178  343.1602158 ]
+The chain is shorter than 50 times the integrated autocorrelation time for 1 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 400;
+tau: [332.49017971 280.92229312 425.51591472 237.11975935 257.57401169
+ 201.79611905 154.46110836]
+The chain is shorter than 50 times the integrated autocorrelation time for 6 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 400;
+tau: [1106.68349599 1123.13032229 1434.71790063  815.54538272  720.44482229
+  481.31087016  366.84309652]
+The chain is shorter than 50 times the integrated autocorrelation time for 4 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 400;
+tau: [ 763.27369318  432.37441657 1213.69195471  966.59041503  358.49002806
+  308.79005746  245.39784566]
+The chain is shorter than 50 times the integrated autocorrelation time for 3 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 400;
+tau: [586.24380172 346.94508268 690.5402929  435.99102553 274.14414103
+ 241.52962844 189.19345069]
+The chain is shorter than 50 times the integrated autocorrelation time for 5 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 400;
+tau: [586.75422581 585.56994279 534.94384343 632.68965303 417.19085513
+ 185.62307422 278.19570232 179.78326772]
+The chain is shorter than 50 times the integrated autocorrelation time for 1 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 400;
+tau: [357.19749859 336.95631941 658.17345365 240.72477145 169.20162655
+ 332.4059906  315.89681399 163.50151781]
+The chain is shorter than 50 times the integrated autocorrelation time for 5 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 400;
+tau: [ 769.57204478  852.00416804 1167.14395401  585.77103755  402.8422315
+  363.77168954  354.73321198]
+The chain is shorter than 50 times the integrated autocorrelation time for 6 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 400;
+tau: [ 845.24779093  631.73122914 1121.78024245  496.50168062  515.11041293
+  660.32399337  298.1723965 ]
+The chain is shorter than 50 times the integrated autocorrelation time for 2 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 400;
+tau: [292.90002567 311.52678361 560.8781629  463.93496097 196.59875954
+ 169.90726618 131.50171078]
+The chain is shorter than 50 times the integrated autocorrelation time for 1 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 400;
+tau: [351.91681049 354.16039604 534.59839589 289.97192471 239.75524724
+ 224.58392414 263.50152089 196.37162851]
+The chain is shorter than 50 times the integrated autocorrelation time for 4 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 400;
+tau: [650.73424418 431.30683528 733.63557416 427.20257585 268.39639928
+ 256.86616608 193.65939707]
+The chain is shorter than 50 times the integrated autocorrelation time for 1 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 400;
+tau: [394.37815714 355.591522   675.16755129 239.76672513 177.23651984
+ 324.0989185  313.63624522 170.36230919]
+The chain is shorter than 50 times the integrated autocorrelation time for 5 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 400;
+tau: [808.92285402 811.28917977 659.13126932 612.53244883 540.9726247
+ 247.43941252 330.18654278 237.23478554]
+The chain is shorter than 50 times the integrated autocorrelation time for 6 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 400;
+tau: [784.12431085 657.82561614 961.97017717 441.99238721 459.75504049
+ 644.1622011  312.98371665]
+The chain is shorter than 50 times the integrated autocorrelation time for 5 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 400;
+tau: [667.63537778 783.956406   713.17996346 665.84483851 254.42232727
+ 326.69823287 664.74407211 198.20388173]
+The chain is shorter than 50 times the integrated autocorrelation time for 1 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 400;
+tau: [223.17790908 243.13429385 463.20751025 370.98085002 153.27927794
+ 133.97999785 114.00439312]
+The chain is shorter than 50 times the integrated autocorrelation time for 6 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 400;
+tau: [526.51081958 539.89601124 696.13371407 910.55767866 444.41412433
+ 476.09131524 215.15782735]
+The chain is shorter than 50 times the integrated autocorrelation time for 2 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 400;
+tau: [400.37680113 401.69463727 246.8982989  313.57419697 223.16811361
+ 340.39725657 106.95419292]
+The chain is shorter than 50 times the integrated autocorrelation time for 4 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 400;
+tau: [327.51558122 207.09052906 577.72442409 482.71604003 523.89041586
+ 165.16289767 572.97782291]
+The chain is shorter than 50 times the integrated autocorrelation time for 4 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 400;
+tau: [484.56545633 421.52359288 533.38294047 583.76946611 210.51078773
+ 146.79823127 374.98745094 152.42297167]
+The chain is shorter than 50 times the integrated autocorrelation time for 1 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 400;
+tau: [148.10812086 134.23217971 384.91387146 405.39141149 213.04142429
+ 124.84316173 121.20880837]
+The chain is shorter than 50 times the integrated autocorrelation time for 5 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 400;
+tau: [415.17180644 517.3661474  586.42591874 582.39033304 232.15912871
+ 307.9015681  562.2336995  177.53080903]
+The chain is shorter than 50 times the integrated autocorrelation time for 1 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 400;
+tau: [166.99653367 181.04077676 411.56990925 354.87532518 200.02290005
+ 169.40553591 172.97315069 215.92786482]
+The chain is shorter than 50 times the integrated autocorrelation time for 5 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 400;
+tau: [416.83122272 424.03278703 616.35743962 799.88466744 384.87231081
+ 415.41158683 191.36318491]
+The chain is shorter than 50 times the integrated autocorrelation time for 5 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 400;
+tau: [526.38779868 478.52749933 578.53283782 635.78223166 206.68848739
+ 151.87419981 417.78255357 161.07290227]
+The chain is shorter than 50 times the integrated autocorrelation time for 4 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 400;
+tau: [1099.3400721   263.0858224  1125.37676777 1289.7751407   969.84213093
+  264.67800178  210.36368303]
+The chain is shorter than 50 times the integrated autocorrelation time for 7 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 400;
+tau: [547.36206274 546.90067826 573.38373826 676.85250239 500.57915763
+ 371.68441088 510.06366378 508.70836801]
+The chain is shorter than 50 times the integrated autocorrelation time for 4 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 400;
+tau: [321.69132416 194.24697042 568.41811862 456.17597186 516.56586168
+ 163.47931198 574.30149117]
+The chain is shorter than 50 times the integrated autocorrelation time for 1 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 400;
+tau: [166.08767045 193.95603519 404.95517451 383.2133236  187.50772284
+ 164.98508171 195.47312488 218.81911044]
+The chain is shorter than 50 times the integrated autocorrelation time for 8 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 400;
+tau: [1770.60467717 1738.67616168 1944.41834222 1726.38182656 1654.39123133
+ 1571.10453256 1522.70127258 1004.06244164]
+The chain is shorter than 50 times the integrated autocorrelation time for 3 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 400;
+tau: [369.46601144 390.92428045 496.82383154 662.12919317 392.24246814
+ 279.65741929 426.77822616 394.75351235]
+The chain is shorter than 50 times the integrated autocorrelation time for 2 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 400;
+tau: [370.13306863 341.47400153 565.84469201 710.86622871 239.50632085
+ 254.28899858 180.32403811 184.67743845]
+The chain is shorter than 50 times the integrated autocorrelation time for 3 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 400;
+tau: [404.44999962 366.49895217 445.93085846 500.84463967 204.47730247
+ 147.40227047 268.18716162 153.49820595]
+The chain is shorter than 50 times the integrated autocorrelation time for 1 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 400;
+tau: [353.9440487  328.54232052 613.6486132  329.30050178 160.58899681
+ 269.97274525 157.78383971]
+The chain is shorter than 50 times the integrated autocorrelation time for 8 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 400;
+tau: [1603.31304138 1584.59507088 1723.89688458 1337.68351386 1321.10146409
+ 1221.04594731 1222.47735327  669.38831799]
+The chain is shorter than 50 times the integrated autocorrelation time for 8 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 400;
+tau: [ 892.12836322 1001.5333762  1317.12045091 1313.38561988  886.35137253
+  967.27184641 1099.69910033  846.70815458]
+The chain is shorter than 50 times the integrated autocorrelation time for 2 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 400;
+tau: [242.34212723 217.96960414 408.91430666 554.63526381 148.7401592
+ 187.50189916 128.58095627 133.82998553]
+The chain is shorter than 50 times the integrated autocorrelation time for 2 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 400;
+tau: [378.56521879 363.42942114 429.7957448  480.69474145 187.82497542
+ 143.89626921 248.4750044  147.96035762]
+The chain is shorter than 50 times the integrated autocorrelation time for 1 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 400;
+tau: [343.0383012  325.71334656 563.53828263 302.94310238 159.63630469
+ 260.31026663 155.27114915]
+The chain is shorter than 50 times the integrated autocorrelation time for 8 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 400;
+tau: [1035.85409693 1020.35704287 1510.54635813 1428.34416706  914.11561981
+  947.34270238 1143.61785245  944.7100454 ]
+The chain is shorter than 50 times the integrated autocorrelation time for 2 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 400;
+tau: [315.00415332 265.5599417  597.2168269  483.6729231  163.21419513
+ 288.50076297 151.10113632]
+The chain is shorter than 50 times the integrated autocorrelation time for 4 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 400;
+tau: [ 932.06042981  473.17977024 1242.51389973  519.13780669  252.99668286
+  258.99637393  250.59984153]
+The chain is shorter than 50 times the integrated autocorrelation time for 2 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 400;
+tau: [429.24239018 430.61431273 294.64938552 349.01260483 137.48040025
+ 183.03508036 178.84575091 362.02475016]
+The chain is shorter than 50 times the integrated autocorrelation time for 2 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 400;
+tau: [227.14965975 203.38795081 401.98007191 467.8446749  138.95050794
+ 248.82551858 122.14452695]
+The chain is shorter than 50 times the integrated autocorrelation time for 5 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 400;
+tau: [ 806.08847119  616.96289696 1138.36091934  765.2598776   321.52358615
+  318.04503645  422.77906886]
+The chain is shorter than 50 times the integrated autocorrelation time for 4 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 400;
+tau: [ 666.08282171  410.70704588 1017.64957751  404.38074378  206.87113618
+  241.72761405  218.17769009]
+The chain is shorter than 50 times the integrated autocorrelation time for 8 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 400;
+tau: [1546.6588244  1549.29106453  922.5950078   959.14041665  519.98848137
+  751.37227435  950.83981588  409.82115422]
+The chain is shorter than 50 times the integrated autocorrelation time for 2 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 400;
+tau: [345.86910005 307.23682039 609.81808794 538.50887155 173.9143202
+ 308.96453419 151.48511902]
+The chain is shorter than 50 times the integrated autocorrelation time for 2 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 400;
+tau: [240.04205126 206.33196925 558.06576538 487.95412856 171.09128137
+ 165.9815566  139.70939026]
+The chain is shorter than 50 times the integrated autocorrelation time for 4 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 400;
+tau: [ 858.00957197  615.57287581 1273.51643566  890.14900561  318.26452794
+  306.77836952  385.20508981]
+The chain is shorter than 50 times the integrated autocorrelation time for 2 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 400;
+tau: [238.4357456  208.77228367 462.45712438 514.91868805 142.92608512
+ 264.96077387 123.97843585]
+The chain is shorter than 50 times the integrated autocorrelation time for 2 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 400;
+tau: [346.19359822 305.00970489 421.46041721 476.37789648 185.27836534
+ 272.76628798 178.48139917]
+The chain is shorter than 50 times the integrated autocorrelation time for 2 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 400;
+tau: [211.36094815 125.82938942 432.27941451 400.0604834  128.15897076
+ 123.27169464 134.5920505 ]
+The chain is shorter than 50 times the integrated autocorrelation time for 6 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 400;
+tau: [1282.68671969 1280.94997487  711.03415001  777.77234381  334.41759863
+  586.69752975  719.93486252  303.58382486]
+The chain is shorter than 50 times the integrated autocorrelation time for 2 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 400;
+tau: [376.34866139 242.48098991 901.56926973 780.99882653 227.10323799
+ 190.98085008 160.67857623]
+The chain is shorter than 50 times the integrated autocorrelation time for 2 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 400;
+tau: [341.14137433 339.72588232 689.15847377 625.27926954 224.59264101
+ 348.74930853 204.81649532]
+The chain is shorter than 50 times the integrated autocorrelation time for 2 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 400;
+tau: [393.59653337 356.38698024 403.57104178 432.19804325 192.00868166
+ 305.96926194 182.4297499 ]
+The chain is shorter than 50 times the integrated autocorrelation time for 8 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 400;
+tau: [1556.4216072  1522.45671273 1195.92540136 1099.81040693 1389.51138754
+ 1571.32851795 1407.45965087 1061.58889164]
+The chain is shorter than 50 times the integrated autocorrelation time for 2 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 400;
+tau: [211.62159739 137.60556727 441.82563828 412.65675015 126.2320299
+ 123.23012711 141.1595081 ]
+The chain is shorter than 50 times the integrated autocorrelation time for 8 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 400;
+tau: [901.79614504 878.64369333 854.14876241 954.7667635  514.18284537
+ 641.86472791 881.35215091 879.38988438]
+The chain is shorter than 50 times the integrated autocorrelation time for 2 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 400;
+tau: [342.72741334 328.54428227 681.87231079 604.43857454 251.84673019
+ 341.68229109 197.97616394]
+The chain is shorter than 50 times the integrated autocorrelation time for 8 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 400;
+tau: [2140.51463944 2152.66753425 1454.06029299 1060.62487583 2099.96364034
+ 2046.78589895 1808.50512306 1233.06720803]
+The chain is shorter than 50 times the integrated autocorrelation time for 8 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 400;
+tau: [798.06843051 808.43945235 740.93816908 849.13622724 509.6860693
+ 619.83540572 820.81268816 785.11101364]
+  [  1/66] F568-3      ok  4b  tau  560.2   35.7tau  acc 0.058  dm22 -0.002  rc_ratio 0.98   23.2min  [23m]
+  [  2/66] ESO079-G014 ok  4b  tau 1165.1   17.2tau  acc 0.060  dm22 -0.008  rc_ratio 0.97   24.6min  [25m]  <<MULTIMODAL>>
+  [  3/66] F571-8      ok  5b  tau  453.5   44.1tau  acc 0.051  dm22 -0.008  rc_ratio 0.98   26.4min  [26m]  <<MULTIMODAL>>
+  [  4/66] ESO116-G012 ok  4b  tau  999.3   20.0tau  acc 0.027  dm22 -0.009  rc_ratio 0.96   27.8min  [28m]  <<MULTIMODAL>>
+  [  5/66] F568-V1     ok  4b  tau 1055.5   18.9tau  acc 0.026  dm22 -0.006  rc_ratio 0.98   28.3min  [28m]  <<MULTIMODAL>>
+  [  6/66] ESO563-G021 ok  4b  tau 1833.4   10.9tau  acc 0.015  dm22 +0.037  rc_ratio 1.09   30.1min  [30m]  <<MULTIMODAL>>
+  [  7/66] F574-1      ok  5b  tau  681.5   29.3tau  acc 0.043  dm22 -0.005  rc_ratio 0.97   31.8min  [32m]
+  [  8/66] F583-4      ok  5b  tau  530.2   37.7tau  acc 0.034  dm22 -0.064  rc_ratio 0.90   33.1min  [33m]  <<MULTIMODAL>>
+  [  9/66] IC4202      ok  3b  tau 2511.7    8.0tau  acc 0.015  dm22 -0.018  rc_ratio 0.96   27.8min  [51m]  <<MULTIMODAL>>
+  [ 10/66] NGC0100     ok  5b  tau  449.5   44.5tau  acc 0.048  dm22 -0.016  rc_ratio 0.95   25.0min  [51m]  <<MULTIMODAL>>
+  [ 11/66] NGC0891     ok  3b  tau  820.7   24.4tau  acc 0.034  dm22 -0.035  rc_ratio 0.86   28.8min  [57m]
+  [ 12/66] NGC0024     ok  5b  tau  364.9   54.8tau  acc 0.070  dm22 -0.017  rc_ratio 0.93   39.2min  [64m]
+  [ 13/66] NGC1003     ok  3b  tau  920.8   21.7tau  acc 0.021  dm22 -0.022  rc_ratio 0.94   37.4min  [68m]  <<MULTIMODAL>>
+  [ 14/66] NGC1090     ok  5b  tau  713.3   28.0tau  acc 0.037  dm22 -0.031  rc_ratio 0.91   38.8min  [71m]  <<MULTIMODAL>>
+  [ 15/66] NGC0801     ok  3b  tau  179.3  111.6tau  acc 0.122  dm22 -0.049  rc_ratio 0.85   43.2min  [71m]
+  [ 16/66] NGC2403     ok  5b  tau  864.2   23.1tau  acc 0.036  dm22 -0.075  rc_ratio 0.79   40.1min  [73m]
+  [ 17/66] NGC2903     ok  5b  tau 1389.6   14.4tau  acc 0.020  dm22 +0.005  rc_ratio 1.01   30.2min  [82m]  <<MULTIMODAL>>
+  [ 18/66] NGC2841     ok  1b  tau  274.5   72.9tau  acc 0.077  dm22 -0.034  rc_ratio 0.86   33.5min  [84m]
+  [ 19/66] NGC3893     ok  3b  tau 1109.9   18.0tau  acc 0.074  dm22 -0.036  rc_ratio 0.90   24.9min  [96m]  <<MULTIMODAL>>
+  [ 20/66] NGC2955     ok  3b  tau  212.1   94.3tau  acc 0.088  dm22 +0.043  rc_ratio 0.95   43.4min  [100m]
+  [ 21/66] NGC3917     ok  4b  tau  717.2   27.9tau  acc 0.045  dm22 -0.020  rc_ratio 0.94   30.0min  [103m]
+  [ 22/66] NGC3521     ok  4b  tau 1218.3   16.4tau  acc 0.022  dm22 -0.009  rc_ratio 0.94   33.6min  [104m]  <<MULTIMODAL>>
+  [ 23/66] NGC2998     ok  5b  tau  166.9  119.8tau  acc 0.109  dm22 -0.018  rc_ratio 0.89   42.7min  [106m]  <<MULTIMODAL>>
+  [ 24/66] NGC3953     ok  2b  tau  463.3   43.2tau  acc 0.073  dm22 -0.059  rc_ratio 0.85   28.4min  [110m]  <<MULTIMODAL>>
+  [ 25/66] NGC3198     ok  5b  tau  127.3  157.1tau  acc 0.106  dm22 -0.057  rc_ratio 0.83   44.3min  [112m]
+  [ 26/66] NGC3972     ok  2b  tau 1249.3   16.0tau  acc 0.027  dm22 -0.019  rc_ratio 0.90   30.3min  [115m]  <<MULTIMODAL>>
+  [ 27/66] NGC4088     ok  2b  tau 1434.7   13.9tau  acc 0.051  dm22 -0.008  rc_ratio 0.98   23.8min  [124m]  <<MULTIMODAL>>
+  [ 28/66] NGC4100     ok  3b  tau  733.6   27.3tau  acc 0.039  dm22 -0.043  rc_ratio 0.89   27.9min  [131m]  <<MULTIMODAL>>
+  [ 29/66] NGC3992     ok  1b  tau  204.5   97.8tau  acc 0.104  dm22 +0.008  rc_ratio 1.02   35.9min  [132m]  <<MULTIMODAL>>
+  [ 30/66] NGC4217     ok  3b  tau  675.2   29.6tau  acc 0.057  dm22 -0.050  rc_ratio 0.90   23.8min  [134m]  <<MULTIMODAL>>
+  [ 31/66] NGC4157     ok  2b  tau  811.3   24.7tau  acc 0.032  dm22 +0.374  rc_ratio 2.33   33.0min  [137m]  <<MODE MISMATCH>>  <<MULTIMODAL>>
+  [ 32/66] NGC4559     ok  3b  tau 1121.8   17.8tau  acc 0.068  dm22 -0.041  rc_ratio 0.88   26.4min  [138m]  <<MULTIMODAL>>
+  [ 33/66] NGC5005     ok  3b  tau  534.6   37.4tau  acc 0.092  dm22 -0.046  rc_ratio 0.85   25.8min  [141m]  <<MULTIMODAL>>
+  [ 34/66] NGC4183     ok  3b  tau  560.9   35.7tau  acc 0.058  dm22 -0.048  rc_ratio 0.89   39.1min  [146m]  <<MULTIMODAL>>
+  [ 35/66] NGC5033     ok  5b  tau  784.0   25.5tau  acc 0.041  dm22 -0.039  rc_ratio 0.87   33.8min  [158m]  <<MULTIMODAL>>
+  [ 36/66] NGC5371     ok  3b  tau  910.6   22.0tau  acc 0.040  dm22 -0.020  rc_ratio 0.89   36.3min  [168m]  <<MULTIMODAL>>
+  [ 37/66] NGC5585     ok  5b  tau  401.7   49.8tau  acc 0.082  dm22 -0.007  rc_ratio 0.97   37.9min  [172m]  <<MULTIMODAL>>
+  [ 38/66] NGC5985     ok  2b  tau  635.8   31.5tau  acc 0.059  dm22 -0.009  rc_ratio 0.96   36.1min  [174m]  <<MULTIMODAL>>
+  [ 39/66] NGC5907     ok  1b  tau 1289.8   15.5tau  acc 0.046  dm22 +0.111  rc_ratio 0.97   37.2min  [174m]
+  [ 40/66] NGC5055     ok  4b  tau  577.7   34.6tau  acc 0.048  dm22 -0.001  rc_ratio 0.99   45.6min  [177m]
+  [ 41/66] UGC02487    INFEASIBLE  no finite posterior in 100000 draws
+  [ 42/66] NGC6195     ok  2b  tau  411.6   48.6tau  acc 0.057  dm22 -0.041  rc_ratio 0.85   41.0min  [182m]
+  [ 43/66] NGC6503     ok  4b  tau  322.7   62.0tau  acc 0.074  dm22 -0.080  rc_ratio 0.78   43.2min  [189m]  <<MULTIMODAL>>
+  [ 44/66] NGC6674     ok  2b  tau  676.9   29.5tau  acc 0.032  dm22 -0.045  rc_ratio 0.85   32.1min  [190m]  <<MULTIMODAL>>
+  [ 45/66] NGC6946     ok  5b  tau 1944.4   10.3tau  acc 0.006  dm22 -0.157  rc_ratio 0.68   37.0min  [205m]  <<MULTIMODAL>>
+  [ 46/66] NGC7793     ok  5b  tau  242.5   82.5tau  acc 0.084  dm22 -0.064  rc_ratio 0.83   34.4min  [209m]
+  [ 47/66] NGC7814     ok  4b  tau  710.9   28.1tau  acc 0.060  dm22 -0.139  rc_ratio 0.67   36.3min  [211m]
+  [ 48/66] NGC7331     ok  1b  tau  500.8   39.9tau  acc 0.057  dm22 -0.111  rc_ratio 0.73   43.1min  [215m]
+  [ 49/66] UGC04278    ok  5b  tau  613.6   32.6tau  acc 0.063  dm22 +0.005  rc_ratio 0.99   26.5min  [217m]  <<MULTIMODAL>>
+  [ 50/66] UGC02885    ok  2b  tau  242.4   82.5tau  acc 0.101  dm22 +0.574  rc_ratio 4.17   40.4min  [218m]  <<MODE MISMATCH>>
+  [ 51/66] UGC03546    ok  4b  tau 1510.5   13.2tau  acc 0.007  dm22 -0.087  rc_ratio 0.76   31.7min  [220m]  <<MULTIMODAL>>
+  [ 52/66] UGC03205    ok  5b  tau  327.0   61.2tau  acc 0.074  dm22 -0.043  rc_ratio 0.87   40.0min  [222m]  <<MULTIMODAL>>
+  [ 53/66] UGC06667    ok  2b  tau 1242.5   16.1tau  acc 0.081  dm22 -0.002  rc_ratio 0.98   15.7min  [231m]
+  [ 54/66] UGC05721    ok  5b  tau  609.8   32.8tau  acc 0.054  dm22 -0.026  rc_ratio 0.93   27.4min  [232m]  <<MULTIMODAL>>
+  [ 55/66] UGC06614    ok  2b  tau  430.6   46.4tau  acc 0.064  dm22 -0.044  rc_ratio 0.82   22.9min  [234m]  <<MULTIMODAL>>
+  [ 56/66] UGC06930    ok  2b  tau 1273.5   15.7tau  acc 0.034  dm22 -0.029  rc_ratio 0.92   18.0min  [236m]  <<MULTIMODAL>>
+  [ 57/66] UGC06446    ok  4b  tau  514.9   38.8tau  acc 0.059  dm22 -0.038  rc_ratio 0.93   27.5min  [236m]  <<MULTIMODAL>>
+  [ 58/66] UGC07151    ok  3b  tau  379.0   52.8tau  acc 0.078  dm22 -0.026  rc_ratio 0.89   20.9min  [243m]
+  [ 59/66] UGC06786    ok  5b  tau 1549.3   12.9tau  acc 0.022  dm22 +0.529  rc_ratio 3.39   28.1min  [245m]  <<MODE MISMATCH>>  <<MULTIMODAL>>
+  [ 60/66] UGC06983    ok  2b  tau  901.6   22.2tau  acc 0.051  dm22 -0.021  rc_ratio 0.94   24.7min  [245m]  <<MULTIMODAL>>
+  [ 61/66] UGC07603    ok  2b  tau  476.4   42.0tau  acc 0.041  dm22 -0.017  rc_ratio 0.95   17.9min  [248m]  <<MULTIMODAL>>
+  [ 62/66] UGC08286    ok  3b  tau  441.8   45.3tau  acc 0.060  dm22 -0.007  rc_ratio 0.96   20.5min  [253m]
+  [ 63/66] UGC11455    ok  3b  tau  354.8   56.4tau  acc 0.073  dm22 -0.005  rc_ratio 0.97   16.9min  [253m]
+  [ 64/66] UGC08550    ok  2b  tau  689.2   29.0tau  acc 0.042  dm22 -0.019  rc_ratio 0.93   19.8min  [253m]  <<MULTIMODAL>>
+  [ 65/66] UGC09133    ok  5b  tau 2152.7    9.3tau  acc 0.023  dm22 +0.958  rc_ratio 11.08   20.4min  [256m]  <<MODE MISMATCH>>  <<MULTIMODAL>>
+  [ 66/66] UGC11914    ok  5b  tau  954.8   20.9tau  acc 0.019  dm22 -0.087  rc_ratio 0.81   17.0min  [260m]  <<MULTIMODAL>>
+
+======================================================================
+  ok 65, skipped 0, infeasible 1, error 0
+  wall 259.6 min
+  now run:  python stage7_run_population.py --merge --outdir stage7_additive
+======================================================================

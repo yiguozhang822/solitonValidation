@@ -1,0 +1,19 @@
+# Python virtual environment
+.venv/
+
+# macOS
+.DS_Store
+
+# Python bytecode cache
+__pycache__/
+*.pyc
+
+# MCMC chain databases (emcee HDFBackend) — regenerable from stage7 runs,
+# too large for git (individual files exceed GitHub's 100MB limit)
+chain_*.h5
+
+# Stage 8 per-galaxy posterior-sample caches — extracted directly from the
+# chain_*.h5 databases above via stage8_population_inference.py --extract,
+# regenerable, large (raw per-sample columns, not summary stats)
+stage8_cache/
+stage8_cache_additive/
