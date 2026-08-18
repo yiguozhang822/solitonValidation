@@ -1,40 +1,0 @@
-
-=== Stage 5 smoke test: NGC2403 [corrected, piecewise] ===
-  metadata from SPARC_Lelli2016c.mrt
-  D0 = 3.160 +/- 0.160 Mpc, inc0 = 63.0 +/- 3.0 deg, Q = 1
-  R in [0.160, 20.870] kpc, bulge fitted: False
-  correction map: Xi0Map (21-term exact collapse, verified on 63 nodes to 5.6e-16)
-  INNER_EXTRAP = powerlaw, REQUIRE_MEASURED_ETA = True
-  free parameters (7): ['log10_m22', 'log10_Msol0', 'alpha', 'log10_rn', 'Yd', 'D', 'inc']
-  fixed: {'Yb': 0.7}
-  procedure 9: N_points = 73 vs N_free = 7 -> PASS
-  prior draws accepted: 57.0%
-  0%|          | 0/500 [00:00<?, ?it/s] 30%|███       | 150/500 [00:00<00:00, 1497.42it/s] 61%|██████    | 303/500 [00:00<00:00, 1512.39it/s] 91%|█████████ | 455/500 [00:00<00:00, 1505.22it/s]100%|██████████| 500/500 [00:00<00:00, 1511.91it/s]
-  0%|          | 0/1000 [00:00<?, ?it/s] 16%|█▌        | 157/1000 [00:00<00:00, 1561.54it/s] 31%|███▏      | 314/1000 [00:00<00:00, 1565.29it/s] 47%|████▋     | 472/1000 [00:00<00:00, 1569.48it/s] 63%|██████▎   | 629/1000 [00:00<00:00, 1563.74it/s] 79%|███████▉  | 788/1000 [00:00<00:00, 1570.18it/s] 95%|█████████▍| 948/1000 [00:00<00:00, 1579.26it/s]100%|██████████| 1000/1000 [00:00<00:00, 1571.34it/s]
-The chain is shorter than 50 times the integrated autocorrelation time for 7 parameter(s). Use this estimate with caution and run a longer chain!
-N/50 = 20;
-tau: [79.49165467 75.67309226 75.66958231 76.73058133 71.54578115 73.02194302
- 69.50634157]
-  sampling wall time 1.0s
-  acceptance fraction = 0.299 -> inside [0.1, 0.7]
-  tau_max = 79.5, chain is 12.6 tau long: pass at the locked 5 tau rule, fail at emcee's 50 tau rule
-      tau[log10_m22   ] = 79.5
-      tau[log10_Msol0 ] = 75.7
-      tau[alpha       ] = 75.7
-      tau[log10_rn    ] = 76.7
-      tau[Yd          ] = 71.5
-      tau[D           ] = 73.0
-      tau[inc         ] = 69.5
-  post-burn samples: 168200 (extra discard 159)
-
-  parameter          16%         50%         84%
-  log10_m22         -2.1108     -0.3034      1.3626
-  log10_Msol0        5.3634      6.6480      8.9803
-  alpha              1.9656      4.0446      6.0887
-  log10_rn          -0.5070      0.5123      1.5236
-  Yd                 0.3978      0.4988      0.6251
-  D                  3.0063      3.1694      3.3271
-  inc               60.0382     63.0606     66.0051
-
-  outputs in /Users/yiguozhang/solitonValidation/stage5_out
-

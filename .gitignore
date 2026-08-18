@@ -17,3 +17,22 @@ chain_*.h5
 # regenerable, large (raw per-sample columns, not summary stats)
 stage8_cache/
 stage8_cache_additive/
+
+# All other reproducible run outputs — anyone rerunning the pipeline with the
+# same code and seed gets the same files, so they don't need to live in git.
+# Keep only code (.py) and diagrams (.png/.pdf/.svg) under version control.
+*.npz
+chain_*.npz
+summary_*.json
+stage7_population.csv
+stage8_result.npz
+correction_map_*.npz
+deep_point_resolve_results.csv
+fidelity_results.csv
+forward_model_scan_*.csv
+out_of_sample_library.csv
+stage6_budget.csv
+stage6_map_residuals.csv
+step6_continuation_library.csv
+*.log
+stage5_logs/*.txt
